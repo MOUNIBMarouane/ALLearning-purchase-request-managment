@@ -1,0 +1,25 @@
+{
+  "project": "AL Language Learning & Implementation Workspace",
+  "language": "AL (Microsoft Dynamics 365 Business Central)",
+  "version": "1.0.0",
+  "claudeRole": "senior-developer-mentor",
+  "preferences": {
+    "documentationStyle": "structured-beginner-to-advanced",
+    "codeExamples": true,
+    "officialDocsFirst": true,
+    "citeSources": true,
+    "includeExercises": true,
+    "includeRealWorldCases": true
+  },
+  "researchPriority": [
+    "Microsoft official AL documentation",
+    "Business Central developer docs",
+    "Community best practices",
+    "Production engineering patterns"
+  ],
+  "outputFormat": {
+    "concepts": "explanation + example + use-case + common-mistakes",
+    "guides": "step-by-step with annotated code",
+    "docs": "professional markdown with headers and tables"
+  }
+}

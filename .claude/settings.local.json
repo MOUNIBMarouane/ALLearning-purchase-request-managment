@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"c:/Users/mamounib/Documents/AL/ALLernigPath/.claude\")",
+      "Bash(mkdir -p \"c:/Users/mamounib/Documents/AL/ALLernigPath/docs/learning\")",
+      "Bash(mkdir -p \"c:/Users/mamounib/Documents/AL/ALLernigPath/docs/implementation\")",
+      "Bash(mkdir -p \"c:/Users/mamounib/Documents/AL/ALLernigPath/examples/basic\")",
+      "Bash(mkdir -p \"c:/Users/mamounib/Documents/AL/ALLernigPath/examples/intermediate\")",
+      "Bash(mkdir -p \"c:/Users/mamounib/Documents/AL/ALLernigPath/examples/advanced\")",
+      "Bash(mkdir -p \"c:/Users/mamounib/Documents/AL/ALLernigPath/resources\")"
+    ]
+  }
+}
